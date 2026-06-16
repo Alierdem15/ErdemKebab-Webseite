@@ -1,0 +1,10 @@
+# robots.txt - Erdem Kebab
+# Sagt Suchmaschinen welche Seiten sie besuchen dürfen
+
+User-agent: *
+Allow: /
+
+Disallow: /impressum.html
+Disallow: /datenschutz.html
+
+Sitemap: https://www.erdemkebab.ch/sitemap.xml

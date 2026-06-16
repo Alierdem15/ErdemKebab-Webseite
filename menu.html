@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Erdem Kebab – Speisekarte</title>
+    <link rel="icon" type="image/png" href="images/bild5.jpg">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <meta name="description" content="Speisekarte von Erdem Kebab – Döner, Wraps und mehr.">
+    <meta name="keywords" content="Speisekarte, Döner, Kebab, Wrap, Preise">
+    <meta name="author" content="Erdem Kebab">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navigation -->
+<header>
+    <nav>
+        <a href="index.html">Erdem Kebab</a>
+        <ul>
+            <li><a href="index.html">Startseite</a></li>
+            <li><a href="menu.html">Speisekarte</a></li>
+            <li><a href="galerie.html">Galerie</a></li>
+            <li><a href="ueber-uns.html">Über Uns</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+            <li><a href="sommerextras.html">Sommerangebote</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- Hauptinhalt Speisekarte -->
+<main>
+    <section>
+
+        <h1>Unsere Speisekarte</h1>
+
+        <!-- Karussell -->
+        <div class="karussell">
+            <div class="karussell-bilder" id="karussell">
+                <img src="images/Bild7.jpeg" alt="Fertiger Kebab">
+                <img src="images/Bild8.jpeg" alt="Offener Kebab">
+                <img src="images/Bild9.jpeg" alt="Sauce">
+                <img src="images/Bild12.jpeg" alt="Fleisch">
+                <img src="images/Bild13.jpeg" alt="Zutaten">
+            </div>
+            <button class="karussell-btn links" onclick="verschiebenLinks()">&#8592;</button>
+            <button class="karussell-btn rechts" onclick="verschiebenRechts()">&#8594;</button>
+        </div>
+
+        <!-- Kebab -->
+        <div class="menu-kategorie">
+            <h2>Kebab</h2>
+            <ul>
+                <li>Kebab</li>
+                <li>Cheese Kebab</li>
+                <li>Kebab mit Fetakäse</li>
+                <li>Kebab mit Aubergine</li>
+                <li>Kebab Gyros</li>
+                <li>Kebab Teller mit Salat</li>
+                <li>Kebab Teller mit Pommes</li>
+                <li>Erdem Kebab</li>
+                <li>Döner Box</li>
+                <li>Kebab Klein im Taschenbrot</li>
+                <li>Kebab mit Ananas</li>
+            </ul>
+        </div>
+
+        <!-- Vegetarisch -->
+        <div class="menu-kategorie">
+            <h2>Vegetarisch</h2>
+            <ul>
+                <li>Vegi Kebab mit Feta</li>
+                <li>Vegi Kebab mit Aubergine</li>
+                <li>Vegi Kebab mit Falafel</li>
+                <li>Salatteller</li>
+                <li>Falafel Box</li>
+            </ul>
+        </div>
+
+        <!-- Snacks -->
+        <div class="menu-kategorie">
+            <h2>Snacks</h2>
+            <ul>
+                <li>Lahmacun mit Kebab</li>
+                <li>Hamburger</li>
+                <li>Lahmacun</li>
+                <li>Hot Dog</li>
+                <li>Cheeseburger</li>
+                <li>Bratwurst mit Pommes</li>
+                <li>Ami Hot Dog</li>
+                <li>Pommes</li>
+                <li>Börek</li>
+            </ul>
+        </div>
+
+        <!-- Poulet -->
+        <div class="menu-kategorie">
+            <h2>Poulet</h2>
+            <ul>
+                <li>Chicken Nuggets</li>
+                <li>Chicken Nuggets Box</li>
+                <li>Pepito</li>
+                <li>Pepito Cheese</li>
+                <li>Fitnessteller</li>
+                <li>Chicken Sandwich</li>
+                <li>Schnitzelteller</li>
+            </ul>
+        </div>
+
+        <!-- Softdrinks -->
+        <div class="menu-kategorie">
+            <h2>Softdrinks</h2>
+            <ul>
+                <li>Coca-Cola</li>
+                <li>Fanta</li>
+                <li>Sprite</li>
+                <li>Uludag Orange</li>
+                <li>Uludag Grün</li>
+                <li>Wasser mit Kohlensäure</li>
+                <li>Wasser ohne Kohlensäure</li>
+                <li>Ice Tea Lemon</li>
+                <li>Ice Tea Peach</li>
+                <li>Rivella Rot</li>
+                <li>Apfelschorle</li>
+                <li>Red Bull</li>
+            </ul>
+        </div>
+
+        <!-- Bier -->
+        <div class="menu-kategorie">
+            <h2>Bier</h2>
+            <ul>
+                <li>Feldschlösschen</li>
+                <li>Heineken</li>
+                <li>Efes</li>
+            </ul>
+        </div>
+
+    </section>
+</main>
+
+<!-- Footer -->
+<footer>
+    <p style="color: #ffffff;">&copy; 2026 Erdem Kebab | 
+        <a href="impressum.html">Impressum</a> | 
+        <a href="datenschutz.html">Datenschutz</a>
+    </p>
+</footer>
+
+<script>
+    let position = 0;
+    const bilder = document.getElementById('karussell');
+    const total = bilder.children.length;
+    const sichtbar = 3;
+
+    function verschiebenRechts() {
+        if (position < total - sichtbar) position++;
+        else position = 0;
+        bilder.style.transform = `translateX(-${position * (100 / sichtbar)}%)`;
+    }
+
+    function verschiebenLinks() {
+        if (position > 0) position--;
+        else position = total - sichtbar;
+        bilder.style.transform = `translateX(-${position * (100 / sichtbar)}%)`;
+    }
+
+    setInterval(verschiebenRechts, 3000);
+</script>
+
+</body>
+</html>

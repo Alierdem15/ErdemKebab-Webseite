@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Erdem Kebab – Kontakt</title>
+    <link rel="icon" type="image/png" href="images/bild5.jpg">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <meta name="description" content="Kontaktieren Sie Erdem Kebab – Schreiben Sie uns eine Nachricht.">
+    <meta name="keywords" content="Kontakt, Nachricht, Erdem Kebab, Adresse, Telefon">
+    <meta name="author" content="Erdem Kebab">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    
+     <!-- Navigation -->
+<header>
+
+    <nav>
+        <a href="index.html">Erdem Kebab</a>
+        <ul>
+            <li><a href="index.html">Startseite</a></li>
+            <li><a href="menu.html">Speisekarte</a></li>
+            <li><a href="galerie.html">Galerie</a></li>
+            <li><a href="ueber-uns.html">Über Uns</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+            <li><a href="sommerextras.html">Sommerangebote</a></li>
+        </ul>
+    </nav>
+
+</header>
+
+<!-- Hauptinhalt Kontakt -->
+<main>
+    <section>
+        <h1>Kontakt</h1>
+        <p>Schreiben Sie uns eine Nachricht!</p>
+
+<form id="kontaktformular" method="post" accept-charset="UTF-8" action="https://www.onlex.de/_formmailer.php?username=AliTokay" enctype="application/x-www-form-urlencoded"> 
+
+    <!-- Name -->
+    <div>
+        <label for="name">Name *</label>
+        <input type="text" id="name" name="name" placeholder="Ihr Name" required>
+        <span id="fehler-name" style="color:red; display:none;">Bitte Name eingeben!</span>
+    </div>
+
+    <!-- Email -->
+    <div>
+        <label for="email">E-Mail *</label>
+        <input type="email" id="email" name="email" placeholder="ihre@email.ch" required>
+        <span id="fehler-email" style="color:red; display:none;">Bitte gültige E-Mail eingeben!</span>
+    </div>
+
+    <!-- Nachricht -->
+    <div>
+        <label for="nachricht">Nachricht *</label>
+        <textarea id="nachricht" name="nachricht" placeholder="Ihre Nachricht..." required></textarea>
+        <span id="fehler-nachricht" style="color:red; display:none;">Bitte Nachricht eingeben!</span>
+    </div>
+
+    <!-- Button -->
+    <button type="submit">Nachricht senden</button>
+
+</form>
+    </section>
+</main>
+
+
+<!-- Footer -->
+<footer>
+    <p style="color: #ffffff;">&copy; 2026 Erdem Kebab | 
+        <a href="impressum.html">Impressum</a> | 
+        <a href="datenschutz.html">Datenschutz</a>
+    </p>
+</footer>
+
+<script>
+    document.getElementById('kontaktformular').addEventListener('submit', function(e) {
+        let allesOk = true;
+
+        if (document.getElementById('name').value.trim() === '') {
+            document.getElementById('fehler-name').style.display = 'block';
+            allesOk = false;
+        } else {
+            document.getElementById('fehler-name').style.display = 'none';
+        }
+
+        const email = document.getElementById('email').value.trim();
+        const emailMuster = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (!emailMuster.test(email)) {
+            document.getElementById('fehler-email').style.display = 'block';
+            allesOk = false;
+        } else {
+            document.getElementById('fehler-email').style.display = 'none';
+        }
+
+        if (document.getElementById('nachricht').value.trim() === '') {
+            document.getElementById('fehler-nachricht').style.display = 'block';
+            allesOk = false;
+        } else {
+            document.getElementById('fehler-nachricht').style.display = 'none';
+        }
+
+        if (!allesOk) {
+            e.preventDefault();
+        }
+    });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Erdem Kebab – Über Uns</title>
+    <link rel="icon" type="image/png" href="images/bild5.jpg">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <!-- SEO Meta-Tags -->
+    <meta name="description" content="Über Erdem Kebab – Unsere Geschichte und unser Team.">
+    <meta name="keywords" content="Über uns, Geschichte, Team, Erdem Kebab">
+    <meta name="author" content="Erdem Kebab">
+
+    <!-- CSS einbinden -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav>
+            <a href="index.html">Erdem Kebab</a>
+            <ul>
+                <li><a href="index.html">Startseite</a></li>
+                <li><a href="menu.html">Speisekarte</a></li>
+                <li><a href="galerie.html">Galerie</a></li>
+                <li><a href="ueber-uns.html">Über Uns</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+                <li><a href="sommerextras.html">Sommerangebote</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hauptinhalt Über Uns -->
+    <main>
+        <section>
+            <h1>Über Uns</h1>
+            <p>Herzlich willkommen bei Erdem Kebab!</p>
+            <p>Seit dem Jahr 2000 bieten wir unseren Gästen in der Schweiz hausgemachten Döner und herzhafte Grillgerichte aus eigener Herstellung. Bei uns kommt alles aus einer erfahrenen Hand – vom Fleisch bis zu den Saucen.</p>
+            <p>Wir legen grossen Wert auf frische Zutaten und verzichten vollständig auf Zusatzstoffe. So erhalten Sie bei uns 100% natürlichen und unverwechselbaren Geschmack.</p>
+            <p>Besuchen Sie uns und überzeugen Sie sich selbst!</p>
+           <!-- Karussell -->
+<div class="karussell">
+    <div class="karussell-bilder" id="karussell2">
+        <img src="images/Bild14.jpeg" alt="Koch am Spiess">
+        <img src="images/Bild15.jpeg" alt="Koch mit Sauce">
+        <img src="images/Bild16.jpeg" alt="Erdem Schild">
+        <img src="images/Bild17.jpeg" alt="Erdem Aussenansicht">
+        <img src="images/Bild18.jpeg" alt="Erdem Baustelle">
+    </div>
+    <button class="karussell-btn links" onclick="links2()">&#8592;</button>
+    <button class="karussell-btn rechts" onclick="rechts2()">&#8594;</button>
+</div>
+        </section>
+    </main>
+
+<!-- Footer -->
+<footer>
+    <p style="color: #ffffff;">&copy; 2026 Erdem Kebab | 
+        <a href="impressum.html">Impressum</a> | 
+        <a href="datenschutz.html">Datenschutz</a>
+    </p>
+</footer>
+
+<script>
+    let pos2 = 0;
+    const bilder2 = document.getElementById('karussell2');
+    const total2 = bilder2.children.length;
+    const sichtbar2 = 3;
+
+    function rechts2() {
+        if (pos2 < total2 - sichtbar2) pos2++;
+        else pos2 = 0;
+        bilder2.style.transform = `translateX(-${pos2 * (100 / sichtbar2)}%)`;
+    }
+
+    function links2() {
+        if (pos2 > 0) pos2--;
+        else pos2 = total2 - sichtbar2;
+        bilder2.style.transform = `translateX(-${pos2 * (100 / sichtbar2)}%)`;
+    }
+
+    setInterval(rechts2, 3000);
+</script>
+
+</body>
+</html>

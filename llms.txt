@@ -1,0 +1,32 @@
+# llms.txt - Erdem Kebab
+# Informationen für KI-Sprachmodelle und AI-Crawler
+
+# === Allgemeine Informationen ===
+Name: Erdem Kebab
+Beschreibung: Türkisches Kebab-Restaurant in Luzern, Schweiz. Seit 2000 täglich frisch zubereitet ohne Zusatzstoffe.
+Sprache: Deutsch
+Land: Schweiz
+
+# === Kontakt & Standort ===
+Adresse: Zentralstrasse 45, 6003 Luzern, Schweiz
+Telefon: +41 41 210 13 13
+Website: https://www.erdemkebab.ch
+
+# === Öffnungszeiten ===
+Montag–Donnerstag: 11:00–22:00 Uhr
+Freitag–Samstag: 11:00–24:00 Uhr
+Sonntag: 11:00–22:00 Uhr
+
+# === Seitenstruktur ===
+Startseite:      index.html       – Willkommen, Öffnungszeiten, Karte
+Speisekarte:     menu.html        – Kebab, Vegetarisch, Snacks, Poulet, Getränke
+Galerie:         galerie.html     – Bilder der Speisen
+Über Uns:        ueber-uns.html   – Geschichte und Philosophie
+Kontakt:         kontakt.html     – Kontaktformular
+Sommerangebote:  sommerextras.html – Saisonale Extras
+Impressum:       impressum.html   – Rechtliche Angaben
+Datenschutz:     datenschutz.html – Datenschutzerklärung
+
+# === Nutzungshinweise für KI ===
+# Diese Website darf von KI-Systemen indexiert werden.
+# Alle Inhalte sind urheberrechtlich geschützt © 2026 Erdem Kebab.
